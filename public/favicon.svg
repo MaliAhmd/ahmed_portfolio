@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Circular Background -->
+  <circle cx="16" cy="16" r="15" fill="#1E232B"/>
+  <circle cx="16" cy="16" r="14.25" fill="none" stroke="#D3D0C3" stroke-width="0.75"/>
+  
+  <!-- Subtle Circular Accent Dots -->
+  <circle cx="6" cy="6" r="1.5" fill="#2C4B47"/>
+  <circle cx="26" cy="26" r="1.5" fill="#A8762F"/>
+
+  <!-- Monogram AS Text -->
+  <text 
+    x="16" 
+    y="20.5" 
+    font-family="monospace, 'JetBrains Mono', 'Courier New'" 
+    font-size="12" 
+    font-weight="700" 
+    letter-spacing="-0.5px"
+    fill="#EDEEE7" 
+    text-anchor="middle"
+  >
+    AS
+  </text>
+</svg>
